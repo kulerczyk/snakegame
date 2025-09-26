@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game z Rankingiem</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>Snake Game</h1>
+            <div class="score-display">Wynik: <span id="score">0</span></div>
+        </header>
+        
+        <main class="game-main">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="game-controls">
+                <button id="startBtn">Start</button>
+                <button id="pauseBtn">Pauza</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+        </main>
+        
+        <aside class="ranking">
+            <h2>Top 10</h2>
+            <ol id="rankingList"></ol>
+        </aside>
+    </div>
+
+    <div id="playerNameModal" class="modal">
+        <div class="modal-content">
+            <h2>Wprowadź swoje imię</h2>
+            <input type="text" id="playerNameInput" placeholder="Twoje imię">
+            <button id="savePlayerNameBtn">Zagraj!</button>
+        </div>
+    </div>
+    
+    <script src="scripts/storage.js"></script>
+    <script src="scripts/game.js"></script>
+    <script src="scripts/ui.js"></script>
+</body>
+</html>
